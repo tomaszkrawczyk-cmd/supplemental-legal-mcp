@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "pl.supplemental/legal",
+  "title": "supplemental.pl — Legal MCP (C.L.A.I.M.S. + PL + EU law)",
+  "description": "Polish/EU legal citation verification: Sejm ELI, EUR-Lex/CELLAR, SAOS, CBOSA, CJEU, C.L.A.I.M.S. Not legal advice.",
+  "version": "1.4.1",
+  "websiteUrl": "https://supplemental.pl/en/tools/mcp-server/",
+  "repository": {
+    "url": "https://github.com/tomaszkrawczyk-cmd/supplemental-legal-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.supplemental.pl/mcp-legal"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://supplemental.pl/img/mcp-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
+}
